@@ -31,6 +31,8 @@ utils.executeDeferred(mW.mSetWild)
 utils.executeDeferred(mSuperCB.superCB)
 # REFERENCE SELECTION SCENE MATCH
 cmds.evalDeferred("import refEdSelSync;refEdSelSync.install()", lowestPriority=True)
+# SAVE WITH METADATA
+cmds.evalDeferred("import save_keep_meta; save_keep_meta.install_menu()", lowestPriority=True)
 
 # COLORBLIND COLOR
 maya.utils.executeDeferred(houdini_protan_maya.apply_ui_palette)
