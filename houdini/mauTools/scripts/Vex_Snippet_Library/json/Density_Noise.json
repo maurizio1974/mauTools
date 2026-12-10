@@ -1,0 +1,5 @@
+{
+    "label": "Density_Noise",
+    "context": "Points",
+    "data": "// controls\nfloat freq = ch(\"freq\"), phase = ch(\"phase\") ;\nfloat pow = ch(\"pow\"), amp = ch(\"amp\") ;\n// noise\nfloat density = noise(@P*freq+phase) ;\n// out\n@density = pow(density, pow) * amp ;\n"
+}

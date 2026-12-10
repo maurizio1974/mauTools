@@ -1,0 +1,5 @@
+{
+    "label": "Find_closest_points",
+    "context": "Points",
+    "data": "float maxdist = 0.8;\nint maxpoints = 10;\n\nint closept[] = pcfind(0, 'P', @P, maxdist, maxpoints);\n"
+}

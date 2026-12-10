@@ -1,0 +1,5 @@
+{
+    "label": "Flatten_Mesh_by_UV",
+    "context": "Points",
+    "data": "// Plave points as UVs in 3d\nv@rest = @P;\n@P = vertex(0, \"uv\", pointvertex(0, @ptnum));\n\n// Return them back\n@P = v@rest\n"
+}

@@ -1,0 +1,5 @@
+{
+    "label": "In_Center_of_Primitives",
+    "context": "Primitives",
+    "data": "// Points in center [Primitive Wrangle]\naddpoint(0,@P);\nremoveprim(0,@primnum,0);\n"
+}

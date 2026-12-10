@@ -1,0 +1,5 @@
+{
+    "label": "Simple_VEX_Growth_Solver",
+    "context": "Points",
+    "data": "//put starting points into activepts[]\nint activepts[];\nactivepts[0] = point(1,\"id\",0);\nactivepts[1] = point(1,\"id\",1);\n\nint iter = 0;\nint progress = 1;\n\n//grow until no more progress is made\nwhile(progress > 0)\n{\n    progress = 0;\n    \n    //grow pts 1 step and write to new pts\n    foreach(int i; activepts)\n    {\n        int ptprims[] = pointprims(0,i);\n        foreach(int y; ptprims)\n        {\n            int primpts[] = primpoints(0,y);\n            foreach(int u; primpts)\n            {\n                int find = find(activepts,u);\n                if(find < 0)\n                {\n                    push(activepts,u);\n                    setpointattrib(0,\"steps\",u,iter+1,\"set\");\n                    progress ++;\n                }\n            }\n        }\n    }\n    iter ++;\n}\n\ni@maxsteps = iter-1;\n"
+}

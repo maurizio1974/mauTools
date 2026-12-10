@@ -1,0 +1,5 @@
+{
+    "label": "prim)names_to_detail",
+    "context": "Detail",
+    "data": "dict names = {};\nfor (int i = 0; i < nprimitives(0); i++)\n{\n    string name_full = prim(0, \"name\", i);\n    string name = split(name_full, '/')[-2];\n    names[name] = 1;\n}\nstring unique_names[] = keys(names);\nsetdetailattrib(0, \"unique_names\", unique_names, \"set\");\n"
+}

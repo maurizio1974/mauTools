@@ -1,0 +1,5 @@
+{
+    "label": "Group_Expand",
+    "context": "Points",
+    "data": "// Need a group filter ('group1') [Point Wrangle]\nint pc = pcopen(0, 'P', @P, ch('radius'), chi('maxpts'));\nwhile (pciterate(pc) > 0)\n{\n    int currentpt;\n    pcimport(pc, 'point.number', currentpt);\n    setpointgroup(0, 'group1', currentpt, 1);\n}\n"
+}

@@ -1,0 +1,5 @@
+{
+    "label": "PrimUV_XYZDist_Combo",
+    "context": "Points",
+    "data": "// Input 1: Geometry to stick - Input 2: Rest Geometry to stick to - Input 3: Animated/Deformed Geometry (needs to have same topology as input 2)\nint posprim;\nvector param_uv;\nfloat dist = xyzdist(1,@P,posprim,param_uv,10);\ni@posprim = posprim;\nv@param_uv = param_uv;\nvector pos = primuv(2,\"P\",i@posprim,v@param_uv);\n@P = pos;\n"
+}

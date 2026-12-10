@@ -1,0 +1,5 @@
+{
+    "label": "Stick_points_to_animated_geometry",
+    "context": "Primitives",
+    "data": "int prim;\nvector uv;\n\n// What prim the scatterd point is close to, and position of this prim in uv space\nxyzdist(1, @P, prim, uv);\n// Set scattered point position \n@P = primuv(2, \"P\", prim, uv);\n"
+}

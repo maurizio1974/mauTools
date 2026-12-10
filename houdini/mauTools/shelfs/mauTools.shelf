@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<shelfDocument>
+
+  <tool name="solaris_framing" label="Solaris Framing" icon="MISC_solaris.svg">
+    <script scriptType="python"><![CDATA[
+import os
+
+# Define the path to your external script (Use forward slashes)
+script_path = "/mnt/projects/tms/06_tools/houdini/disciplines/lighting/solarisFrame.py"
+
+if os.path.exists(script_path):
+    with open(script_path, "r") as f:
+        # Read and execute the script dynamically
+        exec(f.read(), globals())
+else:
+    print(f"Error: Script not found at {script_path}")
+]]></script>
+  </tool>
+
+  <toolshelf name="mau_tools" label="MAU Tools">
+    <memberTool name="solaris_framing"/>
+  </toolshelf>
+
+  <shelfSetByPath path="default">
+    <memberShelf name="mau_tools"/>
+  </shelfSetByPath>
+
+</shelfDocument>

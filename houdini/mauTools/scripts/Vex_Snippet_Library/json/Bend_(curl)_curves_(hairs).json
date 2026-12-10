@@ -1,0 +1,5 @@
+{
+    "label": "Bend_(curl)_curves_(hairs)",
+    "context": "Primitives",
+    "data": "// Primitive wrangle\nint points[] = primpoints(0, @primnum); \n\nmatrix3 matrx = ident();\nfloat angle = radians( chf('angle') );\nvector axis = {1, 0, 0};\n\nvector init_pos = point(0, \"P\", points[0]);\nvector prev_pos = init_pos;\n\nfor (int n=0; n<len(points); n++){\n    vector curr_pos = point(0, \"P\", points[n]);\n    rotate(matrx, angle, axis);\n    \n    // init_pos *= 0.01; // spiral\n    vector new_pos = (curr_pos - init_pos)*matrx + prev_pos;\n    init_pos = curr_pos;\n    prev_pos = new_pos;\n    \n    setpointattrib(0, \"P\", points[n], new_pos); \n    }\n"
+}
