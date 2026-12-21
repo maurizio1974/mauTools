@@ -1936,6 +1936,41 @@ global proc shelf_mTools () {
     shelfButton
         -enableCommandRepeat 1
         -flexibleWidthType 3
+        -flexibleWidthValue 32
+        -enable 1
+        -width 35
+        -height 34
+        -manage 1
+        -visible 1
+        -preventOverride 0
+        -annotation "NovaeShade" 
+        -enableBackground 0
+        -backgroundColor 0 0 0 
+        -highlightColor 0.176471 0.356863 0.690196 
+        -align "center" 
+        -label "import novashade\nreload(novashade)\nnovashade.launch()" 
+        -labelOffset 0
+        -rotation 0
+        -flipX 0
+        -flipY 0
+        -useAlpha 1
+        -font "plainLabelFont" 
+        -imageOverlayLabel "NOVA" 
+        -overlayLabelColor 0.8 0.8 0.8 
+        -overlayLabelBackColor 0 0 0 0.5 
+        -image "pythonFamily.png" 
+        -image1 "pythonFamily.png" 
+        -style "iconOnly" 
+        -marginWidth 0
+        -marginHeight 1
+        -command "import novashade\nreload(novashade)\nnovashade.launch()" 
+        -sourceType "python" 
+        -commandRepeatable 1
+        -flat 1
+    ;
+    shelfButton
+        -enableCommandRepeat 1
+        -flexibleWidthType 3
         -flexibleWidthValue 10
         -enable 1
         -width 13

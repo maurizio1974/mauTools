@@ -1,0 +1,447 @@
+{
+ "src_root": "",
+ "tgt_root": "",
+ "rows": [
+  {
+   "ctrl": "C_spine_body_cont",
+   "ik": "",
+   "joint": "C_pelvis_C_singleton_0_jInit_jDef_SKIN",
+   "slot": "hips",
+   "source": "Hips"
+  },
+  {
+   "ctrl": "C_spine_FK_A_0_cont",
+   "ik": "",
+   "joint": "Spine_C_spine_0_jDef_SKIN",
+   "slot": "spine1",
+   "source": "Spine"
+  },
+  {
+   "ctrl": "C_spine_FK_A_1_cont",
+   "ik": "",
+   "joint": "Spine_C_spine_1_jDef_SKIN",
+   "slot": "spine2",
+   "source": "Spine1"
+  },
+  {
+   "ctrl": "C_spine_FK_A_2_cont",
+   "ik": "",
+   "joint": "Spine_C_spine_2_jDef_SKIN",
+   "slot": "spine3",
+   "source": "Spine1"
+  },
+  {
+   "ctrl": "C_spine_FK_A_3_cont",
+   "ik": "",
+   "joint": "Spine_C_spine_3_jDef_SKIN",
+   "slot": "spine4",
+   "source": "Spine2"
+  },
+  {
+   "ctrl": "",
+   "ik": "",
+   "joint": "",
+   "slot": "spine5",
+   "source": ""
+  },
+  {
+   "ctrl": "",
+   "ik": "",
+   "joint": "",
+   "slot": "spine6",
+   "source": ""
+  },
+  {
+   "ctrl": "C_neck_FK_0_cont",
+   "ik": "",
+   "joint": "C_neck_0_jDef_SKIN",
+   "slot": "neck1",
+   "source": "Neck"
+  },
+  {
+   "ctrl": "C_neck_FK_1_cont",
+   "ik": "",
+   "joint": "C_neck_1_jDef_SKIN",
+   "slot": "neck2",
+   "source": "Neck"
+  },
+  {
+   "ctrl": "C_neck_FK_2_cont",
+   "ik": "",
+   "joint": "C_neck_2_jDef_SKIN",
+   "slot": "neck3",
+   "source": "Neck1"
+  },
+  {
+   "ctrl": "C_neck_FK_3_cont",
+   "ik": "",
+   "joint": "C_neck_3_jDef_SKIN",
+   "slot": "head",
+   "source": "Head"
+  },
+  {
+   "ctrl": "L_FBF_arm_shoulder_cont",
+   "ik": "",
+   "joint": "L_FBF_arm_collar_jDef_SKIN",
+   "slot": "clavicle_L",
+   "source": "LeftShoulder",
+   "shift": [
+    1.0,
+    2.0,
+    0.0
+   ]
+  },
+  {
+   "ctrl": "L_FBF_arm_FK_upArm_cont",
+   "ik": "",
+   "joint": "L_FBF_arm_up_0_jDef_SKIN",
+   "slot": "upperArm_L",
+   "source": "LeftArm",
+   "shift": [
+    2.0,
+    2.0,
+    3.0
+   ]
+  },
+  {
+   "ctrl": "L_FBF_arm_Mocap_lowArm_cont",
+   "ik": "L_FBF_arm_poleVector_cont",
+   "joint": "L_FBF_arm_low_0_jDef_SKIN",
+   "slot": "lowerArm_L",
+   "source": "LeftForeArm"
+  },
+  {
+   "ctrl": "L_FBF_arm_FK_hand_cont",
+   "ik": "L_FBF_arm_IK_hand_cont",
+   "joint": "L_FBF_arm_hand_jDef_SKIN",
+   "slot": "hand_L",
+   "source": "LeftHand"
+  },
+  {
+   "ctrl": "L_FBF_leg_FK_upLeg_cont",
+   "ik": "",
+   "joint": "L_FBF_leg_up_0_jDef_SKIN",
+   "slot": "thigh_L",
+   "source": "LeftUpLeg"
+  },
+  {
+   "ctrl": "L_FBF_leg_FK_lowLeg_cont",
+   "ik": "L_FBF_leg_poleVector_cont",
+   "joint": "L_FBF_leg_low_0_jDef_SKIN",
+   "slot": "shin_L",
+   "source": "LeftLeg"
+  },
+  {
+   "ctrl": "L_FBF_leg_FK_foot_cont",
+   "ik": "L_FBF_leg_IK_foot_cont",
+   "joint": "L_FBF_leg_foot_jDef_SKIN",
+   "slot": "foot_L",
+   "source": "LeftFoot"
+  },
+  {
+   "ctrl": "L_FBF_leg_FK_ball_cont",
+   "ik": "",
+   "joint": "L_FBF_leg_ball_jDef_SKIN",
+   "slot": "toe_L",
+   "source": "LeftToeBase"
+  },
+  {
+   "ctrl": "L_FBF_finger1_Thumb_0_cont",
+   "ik": "",
+   "joint": "L_FBF_finger1_Thumb_0_jDef_SKIN",
+   "slot": "thumb1_L",
+   "source": "LeftHandThumb1"
+  },
+  {
+   "ctrl": "L_FBF_finger1_Thumb_1_cont",
+   "ik": "",
+   "joint": "L_FBF_finger1_Thumb_1_jDef_SKIN",
+   "slot": "thumb2_L",
+   "source": "LeftHandThumb2"
+  },
+  {
+   "ctrl": "L_FBF_finger1_Thumb_2_cont",
+   "ik": "",
+   "joint": "L_FBF_finger1_Thumb_2_jDef_SKIN",
+   "slot": "thumb3_L",
+   "source": "LeftHandThumb3"
+  },
+  {
+   "ctrl": "L_FBF_finger2_Index_1_cont",
+   "ik": "",
+   "joint": "L_FBF_finger2_Index_1_jDef_SKIN",
+   "slot": "index1_L",
+   "source": "LeftHandIndex1"
+  },
+  {
+   "ctrl": "L_FBF_finger2_Index_2_cont",
+   "ik": "",
+   "joint": "L_FBF_finger2_Index_2_jDef_SKIN",
+   "slot": "index2_L",
+   "source": "LeftHandIndex2"
+  },
+  {
+   "ctrl": "L_FBF_finger2_Index_3_cont",
+   "ik": "",
+   "joint": "L_FBF_finger2_Index_3_jDef_SKIN",
+   "slot": "index3_L",
+   "source": "LeftHandIndex3"
+  },
+  {
+   "ctrl": "L_FBF_finger3_Middle_1_cont",
+   "ik": "",
+   "joint": "L_FBF_finger3_Middle_1_jDef_SKIN",
+   "slot": "middle1_L",
+   "source": "LeftHandMiddle1"
+  },
+  {
+   "ctrl": "L_FBF_finger3_Middle_2_cont",
+   "ik": "",
+   "joint": "L_FBF_finger3_Middle_2_jDef_SKIN",
+   "slot": "middle2_L",
+   "source": "LeftHandMiddle2"
+  },
+  {
+   "ctrl": "L_FBF_finger3_Middle_3_cont",
+   "ik": "",
+   "joint": "L_FBF_finger3_Middle_3_jDef_SKIN",
+   "slot": "middle3_L",
+   "source": "LeftHandMiddle3"
+  },
+  {
+   "ctrl": "L_FBF_finger4_Ring_1_cont",
+   "ik": "",
+   "joint": "L_FBF_finger4_Ring_1_jDef_SKIN",
+   "slot": "ring1_L",
+   "source": "LeftHandRing1"
+  },
+  {
+   "ctrl": "L_FBF_finger4_Ring_2_cont",
+   "ik": "",
+   "joint": "L_FBF_finger4_Ring_2_jDef_SKIN",
+   "slot": "ring2_L",
+   "source": "LeftHandRing2"
+  },
+  {
+   "ctrl": "L_FBF_finger4_Ring_3_cont",
+   "ik": "",
+   "joint": "L_FBF_finger4_Ring_3_jDef_SKIN",
+   "slot": "ring3_L",
+   "source": "LeftHandRing3"
+  },
+  {
+   "ctrl": "L_FBF_finger5_Pinky_1_cont",
+   "ik": "",
+   "joint": "L_FBF_finger5_Pinky_1_jDef_SKIN",
+   "slot": "pinky1_L",
+   "source": "LeftHandPinky1"
+  },
+  {
+   "ctrl": "L_FBF_finger5_Pinky_2_cont",
+   "ik": "",
+   "joint": "L_FBF_finger5_Pinky_2_jDef_SKIN",
+   "slot": "pinky2_L",
+   "source": "LeftHandPinky2"
+  },
+  {
+   "ctrl": "L_FBF_finger5_Pinky_3_cont",
+   "ik": "",
+   "joint": "L_FBF_finger5_Pinky_3_jDef_SKIN",
+   "slot": "pinky3_L",
+   "source": "LeftHandPinky3"
+  },
+  {
+   "ctrl": "R_FBF_arm_shoulder_cont",
+   "ik": "",
+   "joint": "R_FBF_arm_collar_jDef_SKIN",
+   "slot": "clavicle_R",
+   "source": "RightShoulder",
+   "shift": [
+    -1.0,
+    -2.0,
+    0.0
+   ]
+  },
+  {
+   "ctrl": "R_FBF_arm_FK_upArm_cont",
+   "ik": "",
+   "joint": "R_FBF_arm_up_0_jDef_SKIN",
+   "slot": "upperArm_R",
+   "source": "RightArm",
+   "shift": [
+    -2.0,
+    -2.0,
+    -3.0
+   ]
+  },
+  {
+   "ctrl": "R_FBF_arm_Mocap_lowArm_cont",
+   "ik": "R_FBF_arm_poleVector_cont",
+   "joint": "R_FBF_arm_low_0_jDef_SKIN",
+   "slot": "lowerArm_R",
+   "source": "RightForeArm"
+  },
+  {
+   "ctrl": "R_FBF_arm_FK_hand_cont",
+   "ik": "R_FBF_arm_IK_hand_cont",
+   "joint": "R_FBF_arm_hand_jDef_SKIN",
+   "slot": "hand_R",
+   "source": "RightHand"
+  },
+  {
+   "ctrl": "R_FBF_leg_FK_upLeg_cont",
+   "ik": "",
+   "joint": "R_FBF_leg_up_0_jDef_SKIN",
+   "slot": "thigh_R",
+   "source": "RightUpLeg"
+  },
+  {
+   "ctrl": "R_FBF_leg_FK_lowLeg_cont",
+   "ik": "R_FBF_leg_poleVector_cont",
+   "joint": "R_FBF_leg_low_0_jDef_SKIN",
+   "slot": "shin_R",
+   "source": "RightLeg"
+  },
+  {
+   "ctrl": "R_FBF_leg_FK_foot_cont",
+   "ik": "R_FBF_leg_IK_foot_cont",
+   "joint": "R_FBF_leg_foot_jDef_SKIN",
+   "slot": "foot_R",
+   "source": "RightFoot"
+  },
+  {
+   "ctrl": "R_FBF_leg_FK_ball_cont",
+   "ik": "",
+   "joint": "R_FBF_leg_ball_jDef_SKIN",
+   "slot": "toe_R",
+   "source": "RightToeBase"
+  },
+  {
+   "ctrl": "R_FBF_finger1_Thumb_0_cont",
+   "ik": "",
+   "joint": "R_FBF_finger1_Thumb_0_jDef_SKIN",
+   "slot": "thumb1_R",
+   "source": "RightHandThumb1"
+  },
+  {
+   "ctrl": "R_FBF_finger1_Thumb_1_cont",
+   "ik": "",
+   "joint": "R_FBF_finger1_Thumb_1_jDef_SKIN",
+   "slot": "thumb2_R",
+   "source": "RightHandThumb2"
+  },
+  {
+   "ctrl": "R_FBF_finger1_Thumb_2_cont",
+   "ik": "",
+   "joint": "R_FBF_finger1_Thumb_2_jDef_SKIN",
+   "slot": "thumb3_R",
+   "source": "RightHandThumb3"
+  },
+  {
+   "ctrl": "R_FBF_finger2_Index_1_cont",
+   "ik": "",
+   "joint": "R_FBF_finger2_Index_1_jDef_SKIN",
+   "slot": "index1_R",
+   "source": "RightHandIndex1"
+  },
+  {
+   "ctrl": "R_FBF_finger2_Index_2_cont",
+   "ik": "",
+   "joint": "R_FBF_finger2_Index_2_jDef_SKIN",
+   "slot": "index2_R",
+   "source": "RightHandIndex2"
+  },
+  {
+   "ctrl": "R_FBF_finger2_Index_3_cont",
+   "ik": "",
+   "joint": "R_FBF_finger2_Index_3_jDef_SKIN",
+   "slot": "index3_R",
+   "source": "RightHandIndex3"
+  },
+  {
+   "ctrl": "R_FBF_finger3_Middle_1_cont",
+   "ik": "",
+   "joint": "R_FBF_finger3_Middle_1_jDef_SKIN",
+   "slot": "middle1_R",
+   "source": "RightHandMiddle1"
+  },
+  {
+   "ctrl": "R_FBF_finger3_Middle_2_cont",
+   "ik": "",
+   "joint": "R_FBF_finger3_Middle_2_jDef_SKIN",
+   "slot": "middle2_R",
+   "source": "RightHandMiddle2"
+  },
+  {
+   "ctrl": "R_FBF_finger3_Middle_3_cont",
+   "ik": "",
+   "joint": "R_FBF_finger3_Middle_3_jDef_SKIN",
+   "slot": "middle3_R",
+   "source": "RightHandMiddle3"
+  },
+  {
+   "ctrl": "R_FBF_finger4_Ring_1_cont",
+   "ik": "",
+   "joint": "R_FBF_finger4_Ring_1_jDef_SKIN",
+   "slot": "ring1_R",
+   "source": "RightHandRing1"
+  },
+  {
+   "ctrl": "R_FBF_finger4_Ring_2_cont",
+   "ik": "",
+   "joint": "R_FBF_finger4_Ring_2_jDef_SKIN",
+   "slot": "ring2_R",
+   "source": "RightHandRing2"
+  },
+  {
+   "ctrl": "R_FBF_finger4_Ring_3_cont",
+   "ik": "",
+   "joint": "R_FBF_finger4_Ring_3_jDef_SKIN",
+   "slot": "ring3_R",
+   "source": "RightHandRing3"
+  },
+  {
+   "ctrl": "R_FBF_finger5_Pinky_1_cont",
+   "ik": "",
+   "joint": "R_FBF_finger5_Pinky_1_jDef_SKIN",
+   "slot": "pinky1_R",
+   "source": "RightHandPinky1"
+  },
+  {
+   "ctrl": "R_FBF_finger5_Pinky_2_cont",
+   "ik": "",
+   "joint": "R_FBF_finger5_Pinky_2_jDef_SKIN",
+   "slot": "pinky2_R",
+   "source": "RightHandPinky2"
+  },
+  {
+   "ctrl": "R_FBF_finger5_Pinky_3_cont",
+   "ik": "",
+   "joint": "R_FBF_finger5_Pinky_3_jDef_SKIN",
+   "slot": "pinky3_R",
+   "source": "RightHandPinky3"
+  }
+ ],
+ "src_rest": {
+  "frame": 1,
+  "kind": "bind",
+  "stored": {}
+ },
+ "tgt_rest": {
+  "frame": 1,
+  "kind": "bind",
+  "stored": {}
+ },
+ "match": "limbs",
+ "arms": "fk",
+ "legs": "ik",
+ "scale": 0.0,
+ "height": 0.0,
+ "in_place": false,
+ "foot_lock": true,
+ "corrections": {},
+ "pole_fade": [
+  8.0,
+  25.0
+ ]
+}
