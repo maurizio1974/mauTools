@@ -35,7 +35,7 @@ cmds.evalDeferred("import refEdSelSync;refEdSelSync.install()", lowestPriority=T
 cmds.evalDeferred("import save_keep_meta; save_keep_meta.install_menu()", lowestPriority=True)
 
 # COLORBLIND COLOR
-maya.utils.executeDeferred(houdini_protan_maya.apply_ui_palette)
+# maya.utils.executeDeferred(houdini_protan_maya.apply_ui_palette)
 
 print('=' * 500)
 print('Mau Environment Loaded')
